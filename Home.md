@@ -1,6 +1,6 @@
 # Welcome to the Projects wiki!
 
-### Authors: Ren, Huilin; Zhu, Houkun; Ju, Xize
+> Authors: Ren, Huilin; Zhu, Houkun; Ju, Xize
 
 ## Contents
 1. Introduction
