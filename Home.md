@@ -1,5 +1,7 @@
 # Welcome to the Projects wiki!
 
+### Authors: Ren, Huilin; Zhu, Houkun; Ju, Xize
+
 ## Contents
 1. Introduction
 2. Architecture and Design
