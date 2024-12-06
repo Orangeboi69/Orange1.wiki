@@ -20,7 +20,7 @@
 5. [**Deployment** via **Terraform**](https://github.com/Orangeboi69/Orange1/wiki/5.Deployment-via-Terraform)  
 6. [**API** - **Testing** and **Debugging**](https://github.com/Orangeboi69/Orange1/wiki/6.-API-%E2%80%90-Testing-and-Debugging)  
 - [_**Appendice**_](https://github.com/Orangeboi69/Orange1/wiki/Appendice)  
-    - Test cases  
+    - [Test cases](https://github.com/Orangeboi69/Orange1/wiki/Appendice#test-cases)  
 
 ---
 
