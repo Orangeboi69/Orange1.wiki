@@ -24,6 +24,7 @@
 
 ---
 
-## Current TODOs:
+## Current TODOs
 
  - Insert Images
+ - Minor Fomart Changes
