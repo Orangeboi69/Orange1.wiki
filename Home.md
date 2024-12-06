@@ -14,7 +14,7 @@
  3.3 Flow chart  
 4. [**Deployment Details**](https://github.com/Orangeboi69/Orange1/wiki/4.-Deployment-Details-%E2%80%90-Manual)  
  4.1 API Gateway  
- 4.2 [Lambda]() 
+ 4.2 [Lambda]()  
  4.3 System Manager Parameter Store  
  4.4 IAM Role  
 5. **Deployment** via **Terraform**  
