@@ -21,3 +21,8 @@
 6. **API** - **Testing** and **Debugging**  
 - _**Appendice**_  
     - Test cases  
+
+---
+
+## Current TODOs:
+
