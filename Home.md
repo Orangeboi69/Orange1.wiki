@@ -4,8 +4,8 @@
 
 ## Contents
 1. [**Introduction**](https://github.com/Orangeboi69/Orange1/wiki/1.-Introduction)
-2. **API**  
- 2.1 Basic configurations  
+2. [**API**](https://github.com/Orangeboi69/Orange1/wiki/2.Overview-of-API)
+ 2.1 [Basic configurations](https://github.com/Orangeboi69/Orange1/wiki/2.Overview-of-API#21-config)
  2.2 Input  
  2.3 Output  
 3. **Architecture and Design**  
