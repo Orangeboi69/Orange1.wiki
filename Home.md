@@ -28,3 +28,4 @@
 
  - Insert Images
  - Minor Fomart Changes
+ - Content in 5. and 6.
