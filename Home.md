@@ -1,7 +1,5 @@
 # Welcome to the Projects wiki!
 
----
-
 ## Contents
 1. Introduction
 2. Architecture and Design
