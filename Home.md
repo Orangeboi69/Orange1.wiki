@@ -13,10 +13,10 @@
  3.2 [Architecture Diagramm](https://github.com/Orangeboi69/Orange1/wiki/3.Architecture-and-Design#31-explanation-of-the-resources-selection)  
  3.3 [Flow chart](https://github.com/Orangeboi69/Orange1/wiki/3.Architecture-and-Design#31-explanation-of-the-resources-selection)  
 4. [**Deployment Details**](https://github.com/Orangeboi69/Orange1/wiki/4.-Deployment-Details-%E2%80%90-Manual)  
- 4.1 API Gateway  
+ 4.1 [API Gateway](https://github.com/Orangeboi69/Orange1/wiki/3.Architecture-and-Design#31-explanation-of-the-resources-selection)  
  4.2 [Lambda](https://github.com/Orangeboi69/Orange1/wiki/4.-Deployment-Details-%E2%80%90-Manual#42-lambda)  
- 4.3 System Manager Parameter Store  
- 4.4 IAM Role  
+ 4.3 [System Manager Parameter Store](https://github.com/Orangeboi69/Orange1/wiki/3.Architecture-and-Design#31-explanation-of-the-resources-selection)  
+ 4.4 [IAM Role](https://github.com/Orangeboi69/Orange1/wiki/3.Architecture-and-Design#31-explanation-of-the-resources-selection)  
 5. **Deployment** via **Terraform**  
 6. **API** - **Testing** and **Debugging**  
 - _**Appendice**_  
