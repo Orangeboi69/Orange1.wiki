@@ -3,7 +3,7 @@
 > Authors: Ren, Huilin; Zhu, Houkun; Ju, Xize
 
 ## Contents
-1. Introduction
+1. [Introduction](https://github.com/Orangeboi69/Orange1/wiki/3.Deployment-Manual)
 2. API
 3. Architecture and Design
 4. Deployment Details
