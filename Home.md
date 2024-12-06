@@ -4,8 +4,10 @@
 
 ## Contents
 1. Introduction
-2. Architecture and Design
-3. Deployment Details
-4. Deployment via Terraform
-5. API
-6. Appendice - Test cases
+2. API
+3. Architecture and Design
+4. Deployment Details
+5. Deployment via Terraform
+6. API - Testing and Debugging
+- Appendice
+    - Test cases
