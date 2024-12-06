@@ -6,8 +6,8 @@
 1. [**Introduction**](https://github.com/Orangeboi69/Orange1/wiki/1.-Introduction)  
 2. [**API**](https://github.com/Orangeboi69/Orange1/wiki/2.Overview-of-API)  
  2.1 [Basic configurations](https://github.com/Orangeboi69/Orange1/wiki/2.Overview-of-API#21-config)  
- 2.2 Input  
- 2.3 Output  
+ 2.2 [Input](https://github.com/Orangeboi69/Orange1/wiki/2.Overview-of-API#22-input)  
+ 2.3 [Output](https://github.com/Orangeboi69/Orange1/wiki/2.Overview-of-API#231-outputresults)  
 3. **Architecture and Design**  
  3.1 Explanation of the resources' selection  
  3.2 Architecture Diagramm  
