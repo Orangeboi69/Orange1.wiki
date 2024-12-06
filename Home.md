@@ -8,7 +8,7 @@
  2.1 Basic configurations  
  2.2 Input  
  2.3 Output  
-3. Architecture and Design  
+3. **Architecture and Design**  
  3.1 Explanation of the resources' selection  
  3.2 Architecture Diagramm  
  3.3 Flow chart  
