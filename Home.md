@@ -5,6 +5,7 @@
 ## Contents
 1. [Introduction](https://github.com/Orangeboi69/Orange1/wiki/1.-Introduction)
 2. API
+
  2.1 Basic configurations
  2.2 Input
  2.3 Output
