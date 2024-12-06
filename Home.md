@@ -8,10 +8,10 @@
  2.1 [Basic configurations](https://github.com/Orangeboi69/Orange1/wiki/2.Overview-of-API#21-config)  
  2.2 [Input](https://github.com/Orangeboi69/Orange1/wiki/2.Overview-of-API#22-input)  
  2.3 [Output](https://github.com/Orangeboi69/Orange1/wiki/2.Overview-of-API#231-outputresults)  
-3. **Architecture and Design**  
- 3.1 Explanation of the resources' selection  
- 3.2 Architecture Diagramm  
- 3.3 Flow chart  
+3. [**Architecture and Design**](https://github.com/Orangeboi69/Orange1/wiki/3.Architecture-and-Design)  
+ 3.1 [Explanation of the resources' selection](https://github.com/Orangeboi69/Orange1/wiki/3.Architecture-and-Design#31-explanation-of-the-resources-selection)  
+ 3.2 [Architecture Diagramm](https://github.com/Orangeboi69/Orange1/wiki/3.Architecture-and-Design#31-explanation-of-the-resources-selection)  
+ 3.3 [Flow chart](https://github.com/Orangeboi69/Orange1/wiki/3.Architecture-and-Design#31-explanation-of-the-resources-selection)  
 4. [**Deployment Details**](https://github.com/Orangeboi69/Orange1/wiki/4.-Deployment-Details-%E2%80%90-Manual)  
  4.1 API Gateway  
  4.2 [Lambda](https://github.com/Orangeboi69/Orange1/wiki/4.-Deployment-Details-%E2%80%90-Manual#42-lambda)  
