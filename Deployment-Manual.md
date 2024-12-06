@@ -1,1 +1,0 @@
-Terraform is used to automate the creation and management of infrastructure resources. This section can be used for debugging if some unexpected error or problem occurs. 
