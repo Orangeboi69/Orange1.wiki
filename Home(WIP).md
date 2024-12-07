@@ -17,8 +17,7 @@
  4.2 [Lambda](https://github.com/Orangeboi69/Orange1/wiki/4.-Deployment-Details-%E2%80%90-Manual#42-lambda)  
  4.3 [System Manager Parameter Store](https://github.com/Orangeboi69/Orange1/wiki/3.Architecture-and-Design#31-explanation-of-the-resources-selection)  
  4.4 [IAM Role](https://github.com/Orangeboi69/Orange1/wiki/3.Architecture-and-Design#31-explanation-of-the-resources-selection)  
-5. [**Deployment** via **Terraform**](https://github.com/Orangeboi69/Orange1/wiki/5.Deployment-via-Terraform)  
-6. [**API** - **Testing** and **Debugging**](https://github.com/Orangeboi69/Orange1/wiki/6.-API-%E2%80%90-Testing-and-Debugging)  
+5. [**API** - **Testing** and **Debugging**](https://github.com/Orangeboi69/Orange1/wiki/6.-API-%E2%80%90-Testing-and-Debugging)  
 - [_**Appendice**_](https://github.com/Orangeboi69/Orange1/wiki/Appendice)  
     - [Test cases](https://github.com/Orangeboi69/Orange1/wiki/Appendice#test-cases)  
 
