@@ -4,7 +4,7 @@ To do the isolation test for Lambda part, create Test event in Lambda Console:
 
 [Image]
 
- - Event JSON: only add or change the bold highlighted part into the given payload.
+ - Event JSON: only add or change the double asterisks highlighted part into the given payload.
 
 ```
 {
