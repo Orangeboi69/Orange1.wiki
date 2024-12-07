@@ -6,20 +6,20 @@ To do the isolation test for Lambda part, create Test event in Lambda Console:
 
  - Event JSON: only add or change the yellow highlighted part into the given payload.
 
-```JSON
+```
 {
     "version":"2.0",
-    //...
+    ...
     "headers": {
         "Header1": "value1",
         "Header2": "value1,value2",
         "x-api-password": "{value}"
     },
-    //...
+    ...
     "body": "{\r\n "image_data": "{image data encoded via base64}" \r\n}",
     "pathParameters": {
         "parameter1":"value1"
     },
-    //...
+    ...
 }
 ```
