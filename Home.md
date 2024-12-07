@@ -27,12 +27,12 @@
 
 | Page | Progress |
 | :--: | :------: |
-|1||
-|2||
-|3||
-|4||
-|5||
-|Appendice||
+|1|100%|
+|2|Missing Screenshots|
+|3|Missing Screenshots|
+|4|100%|
+|5|Missing Screenshots|
+|Appendice|50%|
 
 ## Current TODOs
 
