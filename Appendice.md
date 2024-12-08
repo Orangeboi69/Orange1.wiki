@@ -39,3 +39,23 @@
 ### Case: Service Unavaliable
 
 ![unavaliable](https://github.com/Orangeboi69/Orange1/blob/main/src/screenshots/unavailable.png)
+
+> _json file in this case isn't important_
+
+---
+
+### Case: Kit missing
+
+> the kit isn't inside the image
+
+![no kit](https://github.com/Orangeboi69/Orange1/blob/main/src/screenshots/kitmissing.png)
+
+[missing kit](https://github.com/Orangeboi69/Orange1/blob/main/src/json/kit_missing.json)
+
+---
+
+### Case: part of kit is missing/similar error
+
+![no membrane?](https://github.com/Orangeboi69/Orange1/blob/main/src/screenshots/missingmembrane.png)
+
+[membrane missing](https://github.com/Orangeboi69/Orange1/blob/main/src/json/missingmembrane_nosupport.json)
