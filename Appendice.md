@@ -5,7 +5,7 @@
 
 ### Case: Incorrect Padding
 
-> Syntax error, click [here](https://github.com/Orangeboi69/Orange1/wiki/5.-API-%E2%80%90-Testing-and-Debugging#511-debug-1-incorrect-padding) to get a explaination
+> Syntax error, click [here](https://github.com/Orangeboi69/Orange1/wiki/5.-API-%E2%80%90-Testing-and-Debugging#511-debug-1-incorrect-padding) to get a explaination.
 
 ![incorrect padding](https://github.com/Orangeboi69/Orange1/blob/main/src/screenshots/incorrect_padding.png)
 
