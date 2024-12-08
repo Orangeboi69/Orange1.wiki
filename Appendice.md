@@ -4,7 +4,7 @@
 
 ### Case: Incorrect Padding
 
-> Syntax error
+> Syntax error, click [here](https://github.com/Orangeboi69/Orange1/blob/main/src/screenshots/2.1detail.png) to get a explaination
 
 ![incorrect padding](https://github.com/Orangeboi69/Orange1/blob/main/src/screenshots/incorrect_padding.png)
 
