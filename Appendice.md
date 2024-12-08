@@ -5,7 +5,7 @@
 
 ### Case: Incorrect Padding
 
-> Syntax error, click [here](https://github.com/Orangeboi69/Orange1/blob/main/src/screenshots/2.1detail.png) to get a explaination
+> Syntax error, click [here](https://github.com/Orangeboi69/Orange1/wiki/5.-API-%E2%80%90-Testing-and-Debugging#511-debug-1-incorrect-padding) to get a explaination
 
 ![incorrect padding](https://github.com/Orangeboi69/Orange1/blob/main/src/screenshots/incorrect_padding.png)
 
@@ -38,6 +38,8 @@
 ---
 
 ### Case: Service Unavaliable
+
+> Click [here](https://github.com/Orangeboi69/Orange1/wiki/5.-API-%E2%80%90-Testing-and-Debugging#513-debug-3-service-unavailable) to get a possible fix.
 
 ![unavaliable](https://github.com/Orangeboi69/Orange1/blob/main/src/screenshots/unavailable.png)
 
