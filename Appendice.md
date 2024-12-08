@@ -1,6 +1,6 @@
 ## Screenshot of test cases
 
-> Application used: Postman
+> Application used: Postman  
 > Case "Unauthorized" doesn't need a screenshot
 
 ### Case: Incorrect Padding
