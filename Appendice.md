@@ -4,6 +4,8 @@
 
 ### Case: Incorrect Padding
 
+> Syntax error
+
 ![incorrect padding](https://github.com/Orangeboi69/Orange1/blob/main/src/screenshots/incorrect_padding.png)
 
 [incorrect_padding.json](https://github.com/Orangeboi69/Orange1/blob/main/src/json/incorrect_padding.json)
