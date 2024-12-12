@@ -1,7 +1,7 @@
 ## Screenshot of test cases
 
 > Application used: Postman  
-> Case "Unauthorized" doesn't need a screenshot
+> Case "Unauthorized" doesn't need a screenshot  
 > Some images that were used in the test can be found in the repos image folder
 
 ### Case: Incorrect Padding
